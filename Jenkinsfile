@@ -6,7 +6,7 @@ pipeline {
                 checkout scm
             }
         }
-        stage ('build stage' {
+        stage ('build stage'){
             steps {
                 sh 'mvn install'
             }
