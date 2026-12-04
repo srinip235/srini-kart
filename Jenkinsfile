@@ -18,7 +18,7 @@ pipeline {
 
         stage('deployment stage') {
             steps {
-                sh 'scp target/flipkarts.war root@192.168.56.105:/root/tomcat/apache-tomcat-10.1.62/webapps/'
+                sh 'scp target/srini-kart.war root@192.168.56.105:/root/tomcat/apache-tomcat-10.1.62/webapps/'
             }
         }
 
